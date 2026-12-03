@@ -1,0 +1,11 @@
+build/
+build-*/
+*.user
+*.autosave
+CMakeLists.txt.user*
+dist/
+installer/Output/
+koneksi.ini
+*.exe
+*.o
+*.obj

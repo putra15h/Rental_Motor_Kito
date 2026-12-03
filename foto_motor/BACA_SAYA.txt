@@ -1,0 +1,13 @@
+Taruh FOTO ASLI motor di folder ini (jpg / png / webp).
+Nama file = nama motor (huruf besar/kecil & spasi/garis bawah tidak berpengaruh):
+
+  beat.jpg      -> Honda Beat
+  nmax.jpg      -> Yamaha NMAX
+  vario.jpg     -> Honda Vario
+  aerox.jpg     -> Yamaha Aerox
+  satria.jpg    -> Suzuki Satria
+  (atau lengkap: honda_beat.jpg, yamaha_nmax.png, dst.)
+
+Saat aplikasi dijalankan, foto otomatis dimasukkan ke database untuk motor yang
+belum punya foto. Motor yang sudah punya foto tidak ditimpa
+(ganti lewat Data Motor > Edit).
